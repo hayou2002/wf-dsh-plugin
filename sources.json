@@ -29,6 +29,7 @@
     {
       "name": "dsh-plugin-authoring",
       "mode": "inline",
+      "snapshot": true,
       "source": {
         "kind": "github",
         "repo": "DEVbyQIN/dsh-plugin-kit",
