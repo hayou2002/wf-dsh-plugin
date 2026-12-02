@@ -1,0 +1,61 @@
+{
+  "workflow": "wf-dsh-plugin",
+  "title": "DSH 插件开发",
+  "route": "给 DSH 加功能 / 写 DSH 插件 / 插件装不上或要发布",
+  "status": "active",
+  "created": "2026-11-29",
+  "updated": "2026-12-02",
+  "system": [
+    {
+      "name": "Node.js",
+      "purpose": "构建与测试插件、运行本工作流的自检脚本",
+      "install": "需要 22.19+ 或 24+,装好后 node -v 确认",
+      "check": "node -v"
+    },
+    {
+      "name": "create-dsh-plugin",
+      "purpose": "生成插件骨架:5 种模板,锁死 @deepseek-ai/dsh-tools 的 next 版本",
+      "install": "npm install -g create-dsh-plugin",
+      "check": "create-dsh-plugin --version"
+    },
+    {
+      "name": "DeepSeek Harness 桌面版 CLI",
+      "purpose": "把插件装进 profile 并验证装载;版本必须与 app 一致,不要用 PATH 上的 dsh",
+      "install": "随 DSH 桌面版安装,路径 %LOCALAPPDATA%\\Programs\\DeepSeek Harness\\resources\\runtime\\cli\\bin\\dsh.cmd",
+      "check": "dsh.cmd --version"
+    }
+  ],
+  "sources": [
+    {
+      "name": "dsh-plugin-authoring",
+      "mode": "inline",
+      "source": {
+        "kind": "github",
+        "repo": "DEVbyQIN/dsh-plugin-kit",
+        "subpath": "dsh-plugin-authoring",
+        "commit": "df421b3"
+      },
+      "recorded": "2026-11-29",
+      "uses": "阶段 3-6:骨架模板、契约速查、踩坑库、验收清单、发布手册。内容已整份内置到 vendor/,不单独安装,也不跟上游自动同步",
+      "vendor": {
+        "dir": "vendor/dsh-plugin-authoring",
+        "entry": "ENTRY.md",
+        "files": 25,
+        "refresh": "见 references/habits.md 的「更新内置副本」一节"
+      }
+    }
+  ],
+  "env_digest": "aef25997f3842ccd3830b9027fc83ec0f524630a7bd2521fbd2449ea075555ab",
+  "scripts": [
+    {
+      "name": "check_env",
+      "purpose": "DSH 插件开发环境自检：Node、脚手架、桌面 CLI 与内置资产",
+      "kind": "detector",
+      "lang": "node",
+      "entry": "scripts/check-env.mjs",
+      "test": "",
+      "target": "",
+      "last_verified": "2026-11-29"
+    }
+  ]
+}

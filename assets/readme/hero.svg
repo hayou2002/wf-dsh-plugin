@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">wf-dsh-plugin 工作流示意</title>
+  <desc id="hero-desc">六步把一句需求做成装得上、看得见、发得出的 DSH 插件：起意、选型、起骨架、填实现、三层验证、交付。</desc>
+  <rect width="1200" height="340" rx="24" fill="#F5F3EE"/>
+  <rect x="1" y="1" width="1198" height="338" rx="23" fill="none" stroke="#E4DED2"/>
+
+  <g font-family="-apple-system, 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <rect x="70" y="54" width="196" height="30" rx="15" fill="#E3E9E1"/>
+    <circle cx="88" cy="69" r="4.5" fill="#3D5C4C"/>
+    <text x="102" y="75" font-size="15" letter-spacing="1.6" fill="#3D5C4C">DSH PLUGIN · 六步</text>
+
+    <text x="68" y="152" font-size="58" font-weight="700" fill="#22251F">wf-dsh-plugin</text>
+    <text x="70" y="198" font-size="22" fill="#5F655B">一句需求，做成装得上、看得见、发得出的插件</text>
+    <text x="70" y="240" font-size="18" fill="#7C8176">不 fork 源码 · 不装外部技能 · 断网也能走完</text>
+
+    <g transform="translate(70 268)">
+      <rect width="158" height="44" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/>
+      <path d="M20 22h10m-4-4 4 4-4 4" fill="none" stroke="#3D5C4C" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="42" y="28" font-size="14" font-weight="600" fill="#47423B">模板内置</text>
+
+      <rect x="170" width="158" height="44" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/>
+      <path d="M190 16v12m0 0 5-5m-5 5-5-5" fill="none" stroke="#3D5C4C" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="212" y="28" font-size="14" font-weight="600" fill="#47423B">三层验证</text>
+
+      <rect x="340" width="158" height="44" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/>
+      <circle cx="360" cy="22" r="6" fill="none" stroke="#3D5C4C" stroke-width="1.6"/>
+      <text x="382" y="28" font-size="14" font-weight="600" fill="#47423B">真装一次</text>
+    </g>
+
+    <text x="70" y="332" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#8A8377">起意 · 选型 · 骨架 · 实现 · 验证 · 交付</text>
+  </g>
+
+  <g transform="translate(700 34)" font-family="-apple-system, 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <rect width="440" height="272" rx="20" fill="#EFEBE2" stroke="#DAD2C5"/>
+    <rect x="1" y="1" width="438" height="52" rx="19" fill="#FFFDF8"/>
+    <rect x="20" y="14" width="26" height="26" rx="8" fill="#3D5C4C"/>
+    <path d="M27 22h12M27 28h12M27 34h8" stroke="#FFFDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="58" y="33" font-size="17" font-weight="700" fill="#2B2822">设置 → 插件管理</text>
+    <circle cx="392" cy="27" r="4" fill="#3D5C4C"/>
+    <text x="402" y="32" font-size="12" fill="#777064">已启用</text>
+
+    <g transform="translate(20 70)">
+      <rect width="400" height="60" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/>
+      <rect x="14" y="14" width="32" height="32" rx="9" fill="#E7ECE5"/>
+      <path d="M24 24h12M24 30h8" stroke="#2F5D50" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="58" y="27" font-size="14" font-weight="600" fill="#2B2822">my-plugin</text>
+      <text x="58" y="45" font-size="12" fill="#777064">Host + Client · 已加载</text>
+      <rect x="322" y="18" width="62" height="24" rx="12" fill="#E8F0EA"/>
+      <text x="353" y="34" font-size="12" text-anchor="middle" fill="#2F5D50">运行中</text>
+
+      <rect y="74" width="400" height="60" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/>
+      <rect x="14" y="88" width="32" height="32" rx="9" fill="#FBF3DD"/>
+      <path d="M24 98h12M24 104h8" stroke="#A87B1E" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="58" y="101" font-size="14" font-weight="600" fill="#2B2822">slash 命令</text>
+      <text x="58" y="119" font-size="12" fill="#777064">工具注册 · 对话可调用</text>
+      <rect x="322" y="92" width="62" height="24" rx="12" fill="#F3E9C8"/>
+      <text x="353" y="108" font-size="12" text-anchor="middle" fill="#7A5B18">已注册</text>
+
+      <rect y="148" width="400" height="60" rx="12" fill="#FFFDF8" stroke="#DDD5C8"/>
+      <rect x="14" y="162" width="32" height="32" rx="9" fill="#EEE9DF"/>
+      <circle cx="30" cy="178" r="7" fill="none" stroke="#66563D" stroke-width="1.6"/>
+      <text x="58" y="175" font-size="14" font-weight="600" fill="#2B2822">node --test</text>
+      <text x="58" y="193" font-size="12" fill="#777064">骨架自测 · 13 项全绿</text>
+      <text x="322" y="184" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#2F5D50">PASS 13</text>
+    </g>
+  </g>
+</svg>
