@@ -59,6 +59,8 @@ node scripts/check-env.mjs
 | `vendor/.../workflow/recon.workflow.js` | 契约 / Windows / 分发三条并行侦察线 |
 
 内置的是上游快照，不跟上游自动同步；升级时整体替换，再跑一次 `check-env.mjs`。
+上游为 [DEVbyQIN/dsh-plugin-kit](https://github.com/DEVbyQIN/dsh-plugin-kit) 的 `dsh-plugin-authoring`（MIT），
+`vendor/` 保留原样，本仓库只增加工作流层。
 
 ## 安装
 
