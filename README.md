@@ -1,5 +1,7 @@
 # wf-dsh-plugin
 
+> 当前版本：`0.0.1`（2026-12-04）
+
 ![wf-dsh-plugin 工作流示意:六步把一句需求做成装得上、看得见、发得出的 DSH 插件](assets/readme/hero.svg)
 
 给 DeepSeek Harness（DSH）加功能时先走这条：写一个插件挂到 Cordis 容器上，不 fork 源码。
@@ -20,7 +22,7 @@
 - 改 DSH 自身内核或 Cordis 组合树 → 用 `dsh-doc`
 - 只改一处文案、调一个间距 → 直接改
 - 普通网页或前端页面 → `oil-ui-pro` 或 `wf-design`
-- 从 Hana App 移植 → `wf-hana-to-dsh`
+- 从 DSH 插件移植到 Hana → `wf-dsh-to-hana`
 
 ## 六步
 
@@ -78,7 +80,7 @@ npx skills add hayou2002/wf-dsh-plugin
 
 ## 同系列
 
-- [wf-hana-to-dsh](https://github.com/hayou2002/wf-hana-to-dsh)：把 Hana App 移植成 DSH 插件
+- [wf-dsh-to-hana](https://github.com/hayou2002/wf-dsh-to-hana)：把 DSH 插件移植成 Hana 扩展应用
 - [wf-maker](https://github.com/hayou2002/wf-maker)：把流程做成工作流 Skill
 - [wf-github-ops](https://github.com/hayou2002/wf-github-ops)：本地 Git 整理与 GitHub 上传
 

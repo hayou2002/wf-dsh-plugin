@@ -2,7 +2,7 @@
 name: wf-dsh-plugin
 description: "做 DSH 插件时先走这条:给 DeepSeek Harness(DSH / dsh)加功能、写插件、把插件装进 DSH 或发布到 GitHub / npm。触发场景:用户说「写一个 DSH 插件」「给 DSH 加个 XX 功能 / 按钮 / 面板 / 命令」「这个插件装不上 DSH」「插件想发布上线」时,走本流程。本技能是选路层,脚手架模板、契约速查、踩坑库、验收清单已全部内置在 vendor/,不依赖任何外部技能。不用于改 DSH 内核源码(用 dsh-doc),也不用于普通网页或前端页面。"
 metadata:
-  version: "0.1.1"
+  version: "0.0.1"
 ---
 
 # DSH 插件开发
@@ -44,6 +44,14 @@ metadata:
 插件代码层面的 12 条硬规则在 [ENTRY.md](vendor/dsh-plugin-authoring/ENTRY.md) 的「硬规则」一节,
 每写一个文件对照一次,不要凭记忆。
 
+## 重点强调与约束
+
+- C1 真实界面才算做完：命令行和单测通过只证明代码能跑，必须在真实 Web 界面看到入口并触发一次。
+- C2 只用桌面版 CLI 安装：PATH 上的 `dsh` 可能版本不一致，装插件统一用桌面版自带 CLI。
+- C3 内置快照不跟上游自动同步：只有确认上游更新时才刷新 `vendor/`，改完重跑 `check-env`。
+
+完整字段与执行证据见 [constraints.md](references/constraints.md)。
+
 ## 依赖与环境
 
 见 [environment.md](references/environment.md)(由 wf-maker 生成,勿手改)。
@@ -55,6 +63,16 @@ node scripts/check-env.mjs
 
 `environment.md` 的技能表里会把 `dsh-plugin-authoring` 记成「只写步骤」,那是 wf-maker 的分类措辞。
 它**不需要安装**:内容已经整份放在 `vendor/`,也不跟上游自动同步。
+
+## 文件治理
+
+插件项目按「源码 / `docs/` / `work/` / `outputs/` / `_temp/`」五区放：源码、`cordis.patch.yml`、`test/`、`locale/` 留在项目根；契约和预览进 `docs/`；实验与截图草稿进 `work/`；可安装包和交付截图进 `outputs/`；临时脚手架进 `_temp/`。运行时数据写 `$DSH_HOME/<插件名>/`，不写进源码目录。版本变化写 `CHANGELOG.md`，清理只动 `node_modules/`、构建产物和可重建缓存。
+
+## 维护与治理
+
+- 版本：同一维护批次收口 +0.0.1，用 `wf.py bump` 记一条 `history`；只是用它开发插件、只读检查或刷新环境基线都不升版。
+- 体检：每月 `audit`；每季度或每用 10 次跑 `usability`，按冷启动、典型任务、维护任务三场试用判断是否还省事。
+- 回看：新增契约或踩坑后先看它该进 ENTRY、contracts、pitfalls 还是 habits，不直接往文件末尾追加。
 
 ## 详细步骤
 

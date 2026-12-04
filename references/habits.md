@@ -36,8 +36,8 @@
 内置的是**快照**,不跟上游自动同步。上游有更新时:
 
 ```bash
-git clone --depth 1 https://github.com/DEVbyQIN/dsh-plugin-kit.git /tmp/kit
-cp -r /tmp/kit/dsh-plugin-authoring/* <本技能>/vendor/dsh-plugin-authoring/
+git clone --depth 1 https://github.com/DEVbyQIN/dsh-plugin-kit.git "$env:TEMP\kit"
+Copy-Item "$env:TEMP\kit\dsh-plugin-authoring\*" "<本技能>\vendor\dsh-plugin-authoring\" -Recurse -Force
 # 把 vendor 里的 SKILL.md 改名为 ENTRY.md,再跑一次 check-env
 ```
 
